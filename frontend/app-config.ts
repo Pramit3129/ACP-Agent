@@ -20,8 +20,8 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'Mythera',
-  pageTitle: 'Mythera D&D',
+  companyName: 'Shopping Assistant',
+  pageTitle: 'Shopping Assistant',
   pageDescription: 'A voice agent for exploring a D&D world',
 
   supportsChatInput: true,

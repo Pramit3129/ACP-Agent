@@ -17,8 +17,7 @@ const ANIMATION_TRANSITION = {
   type: 'spring',
   stiffness: 675,
   damping: 75,
-  mass: 1,
-};
+} as const;
 
 const classNames = {
   // GRID
@@ -136,9 +135,9 @@ export function TileLayout({ chatOpen }: TileLayoutProps) {
                   >
                     <span
                       className={cn([
-                        'bg-muted min-h-2.5 w-2.5 rounded-full',
+                        'bg-black/20 min-h-2.5 w-2.5 rounded-full',
                         'origin-center transition-colors duration-250 ease-linear',
-                        'data-[lk-highlighted=true]:bg-foreground data-[lk-muted=true]:bg-muted',
+                        'data-[lk-highlighted=true]:bg-black',
                       ])}
                     />
                   </BarVisualizer>
